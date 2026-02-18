@@ -288,7 +288,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           const SizedBox(width: 12),
                           Expanded(
                             child: Text(
-                              'Quito – Ecuador, Cumbayá\nGarcía Moreno E1-35 y Chimborazo',
+                              'Quito - Ecuador',
                               style: TextStyle(color: AppColors.textSecondary),
                             ),
                           ),
