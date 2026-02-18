@@ -109,8 +109,7 @@ control_gastos/
 
 ## 🌎 Información de Contacto - TST Solutions
 
-📍 **Quito – Ecuador**  
-Cumbayá, García Moreno E1-35 y Chimborazo
+📍 **Quito - Ecuador**
 
 📱 **WhatsApp:** +593 99 796 2747  
 💬 **Telegram:** @TST_Ecuador  
@@ -119,11 +118,6 @@ Cumbayá, García Moreno E1-35 y Chimborazo
 🌐 **Web:** https://tst-solutions.netlify.app/  
 📘 **Facebook:** https://www.facebook.com/tstsolutionsecuador/  
 🐦 **Twitter/X:** https://x.com/SolutionsT95698
-
-⏰ **Horario:**  
-L–V: 08h00 – 18h00  
-Sábados: 09h00 – 13h00  
-Soporte 24/7 para emergencias
 
 ---
 
