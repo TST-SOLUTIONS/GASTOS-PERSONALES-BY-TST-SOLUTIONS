@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    
+    <!-- Wallet icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,38h32c2.2,0 4,1.8 4,4v24c0,2.2 -1.8,4 -4,4H38c-2.2,0 -4,-1.8 -4,-4V42c0,-2.2 1.8,-4 4,-4z"/>
+    
+    <!-- Wallet detail -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M42,46h24v4H42z"/>
+    
+    <!-- Dollar sign -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M54,50v16M50,53h8M50,59h8"
+        android:strokeWidth="2"
+        android:strokeColor="#00BFA5"/>
+    
+    <!-- TST text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,62l2,0l0,8l-2,0l0,-4l-2,0l0,4l-2,0l0,-8l2,0l0,3l2,0l0,-3z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,62l2,0l0,8l-2,0l0,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,62l2,3l2,-3l2,0l0,8l-2,0l0,-5l-2,3l-2,-3l0,5l-2,0l0,-8l2,0z"/>
+    
+</vector>
